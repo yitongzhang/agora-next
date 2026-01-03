@@ -22,8 +22,14 @@ export async function createDelegateStatement({
   message: string;
   scwAddress?: string;
 }) {
-  const { twitter, warpcast, discord, email, notificationPreferences } =
-    delegateStatement;
+  const {
+    twitter,
+    warpcast,
+    discord,
+    email,
+    notificationPreferences,
+    openToSponsoringProposals,
+  } = delegateStatement;
   const { slug } = Tenant.current();
 
   // Regenerate expected message from form data and compare
@@ -37,6 +43,7 @@ export async function createDelegateStatement({
     topStakeholders: delegateStatement.topStakeholders,
     scwAddress,
     notificationPreferences,
+    openToSponsoringProposals,
   });
 
   // Verify signature against the message

@@ -16,6 +16,7 @@ export function createDelegateStatementMessage(
     topStakeholders: Array<{ type: string; value: string }>;
     scwAddress?: string;
     notificationPreferences: any;
+    openToSponsoringProposals?: "yes" | "no" | null;
   }
 ): string {
   const messageBody = {
@@ -31,6 +32,7 @@ export function createDelegateStatementMessage(
     topStakeholders: additionalData.topStakeholders,
     scwAddress: additionalData.scwAddress,
     notificationPreferences: additionalData.notificationPreferences,
+    openToSponsoringProposals: additionalData.openToSponsoringProposals,
   };
 
   // Use consistent formatting with tab indentation

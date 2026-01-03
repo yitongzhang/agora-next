@@ -78,6 +78,7 @@ export default function DelegateStatementForm({
       topStakeholders: values.topStakeholders,
       scwAddress,
       notificationPreferences: values.notificationPreferences,
+      openToSponsoringProposals: values.openToSponsoringProposals,
     });
 
     try {

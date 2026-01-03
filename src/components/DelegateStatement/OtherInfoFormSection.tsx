@@ -5,6 +5,7 @@ import DelegateStatementBoolSelector, {
 import { type UseFormReturn } from "react-hook-form";
 import { type DelegateStatementFormValues } from "./CurrentDelegateStatement";
 import NotificationSelector from "./NotificationSelector";
+import SponsoringProposalsSelector from "./SponsoringProposalsSelector";
 import Tenant from "@/lib/tenant/tenant";
 
 export default function OtherInfoFormSection({
@@ -46,7 +47,8 @@ export default function OtherInfoFormSection({
           name="email"
           form={form}
         />
-        <div className="col-span-full">
+        <div className="col-span-full flex flex-col gap-6">
+          <SponsoringProposalsSelector form={form} />
           {requireCodeOfConduct && (
             <DelegateStatementBoolSelector form={form} />
           )}
