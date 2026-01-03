@@ -1,5 +1,6 @@
 import React, { Fragment } from "react";
 import ForumsSearch from "./ForumsSearch";
+import CreateTopicButton from "./CreateTopicButton";
 import {
   Breadcrumb,
   BreadcrumbList,
@@ -62,8 +63,9 @@ export default function ForumsHeader({
 
           {description ? <h3 className="text-primary">{description}</h3> : null}
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 items-center">
           <ForumsSearch />
+          <CreateTopicButton />
         </div>
       </div>
     </div>
